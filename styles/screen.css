@@ -126,7 +126,9 @@ a {
 .window li a.masto {
 	background-image: url("../images/icons/masto.png");
 }
-
+.window li a.boxd {
+	background-image: url("../images/icons/letterboxd.png");
+}
 
 
 /* #MARK - Double the pixels for larger screens */
